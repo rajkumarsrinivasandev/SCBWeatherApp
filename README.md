@@ -7,6 +7,12 @@ A weather app for Android built with Kotlin and Jetpack Compose, featuring offli
 
 <img width="400" height="800" alt="Screenshot_20260726_104131" src="https://github.com/user-attachments/assets/e08f3f71-a93b-46ac-9034-91dca5ff2988" />
 
+<img width="400" height="800" alt="Screenshot_20260726_111958" src="https://github.com/user-attachments/assets/342bd539-ade9-42bd-b22f-076260396bb5" />
+
+<img width="400" height="800" alt="Screenshot_20260726_112026" src="https://github.com/user-attachments/assets/efaf6af7-3a48-4955-9d5c-fde141de635a" />
+
+<img width="400" height="800" alt="Screenshot_20260726_111709" src="https://github.com/user-attachments/assets/d5c863f4-43cb-4f6f-9d97-285eda80ac2b" />
+
 <img width="400" height="800" alt="Screenshot_20260726_103941" src="https://github.com/user-attachments/assets/08dffdc1-8798-4fbd-8239-eb1555bf7ed5" />
 
 ## Features
