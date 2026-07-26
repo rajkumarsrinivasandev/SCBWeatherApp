@@ -2,7 +2,9 @@
 
 A weather app for Android built with Kotlin and Jetpack Compose, featuring offline-first caching, background sync, and a UI that adapts its theme to the current weather.
 
-Built with [Claude Code](https://claude.com/claude-code) — used throughout for architecture, feature implementation, and Android best practices.
+
+<img width="1080" height="2400" alt="Screenshot_20260726_103216" src="https://github.com/user-attachments/assets/016dece5-920d-440d-9036-be16362d0eb0" />
+
 
 ## Features
 
@@ -61,4 +63,3 @@ Presentation → Domain ← Data
 ## References
 
 - [OpenWeatherMap API docs](https://openweathermap.org/api)
-- [Claude Code](https://claude.com/claude-code)
