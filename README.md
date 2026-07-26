@@ -3,8 +3,11 @@
 A weather app for Android built with Kotlin and Jetpack Compose, featuring offline-first caching, background sync, and a UI that adapts its theme to the current weather.
 
 
-<img width="1080" height="2400" alt="Screenshot_20260726_103216" src="https://github.com/user-attachments/assets/016dece5-920d-440d-9036-be16362d0eb0" />
+<img width="400" height="800" alt="Screenshot_20260726_103216" src="https://github.com/user-attachments/assets/016dece5-920d-440d-9036-be16362d0eb0" />
 
+<img width="400" height="800" alt="Screenshot_20260726_104131" src="https://github.com/user-attachments/assets/e08f3f71-a93b-46ac-9034-91dca5ff2988" />
+
+<img width="400" height="800" alt="Screenshot_20260726_103941" src="https://github.com/user-attachments/assets/08dffdc1-8798-4fbd-8239-eb1555bf7ed5" />
 
 ## Features
 
