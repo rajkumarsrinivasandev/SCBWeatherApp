@@ -72,3 +72,10 @@ Presentation → Domain ← Data
 ## References
 
 - [OpenWeatherMap API docs](https://openweathermap.org/api)
+
+## Credits & Acknowledgments
+While this Android application is designed and maintained by me, I would like to extend courtesy to the following AI tools that assisted in the development process:
+* **Claude** – For real-time code suggestions and boilerplate generation.
+* **Gemini** – For architectural guidance, code debugging.
+
+  
