@@ -35,6 +35,6 @@ class WeatherSyncScheduler @Inject constructor(
 
     private companion object {
         const val SYNC_WORK_NAME = "weather_sync"
-        const val SYNC_INTERVAL_MINUTES = 1L
+        const val SYNC_INTERVAL_MINUTES = 15L
     }
 }

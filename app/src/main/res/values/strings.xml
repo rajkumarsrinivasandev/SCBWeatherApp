@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AIWeatherApp</string>
+    <string name="app_name">SCBWeatherApp</string>
 
     <string name="notification_channel_weather_alerts">Weather Alerts</string>
     <string name="notification_channel_weather_alerts_description">Time-sensitive extreme weather alerts for your saved cities</string>
